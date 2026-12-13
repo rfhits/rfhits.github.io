@@ -21,5 +21,11 @@ outputs:
 
 markup:
   goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          inline: [['$', '$'], ['\(', '\)']]
+          block: [['$$', '$$'], ['\[', '\]']]
     renderer:
       unsafe: true
